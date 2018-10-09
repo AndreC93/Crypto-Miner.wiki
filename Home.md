@@ -1,4 +1,5 @@
 Welcome to the Crypto-Miner wiki!
+This is the timeline and wireframe I followed during production.
 
 ## Wireframes
 This app will have a single screen with the game board, a title header, an instructions panel, buttons to Github, LinkedIn, and personal site, and a mute button. 
