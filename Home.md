@@ -3,7 +3,7 @@ This is the timeline and wireframe I followed during production.
 
 ## Wireframes
 This app will have a single screen with the game board, a title header, an instructions panel, buttons to Github, LinkedIn, and personal site, and a mute button. 
-![wireframe](./assets/images/wireframe.png)
+![wireframe](https://github.com/AndreC93/Crypto-Miner/blob/master/assets/images/wireframe.png)
 ## Timeline
 **Day 1:** Setup any necessary Node packages. Lay groundwork for the next two days. Goals of the day: 
 * Make skeleton for script file and source images to be used later.  
